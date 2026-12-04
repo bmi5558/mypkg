@@ -18,7 +18,7 @@ knitr::opts_chunk$set(
 <!-- badges: start -->
 <!-- badges: end -->
 
-The goal of mypkg is to ...
+The goal of mypkg is to split string.
 
 ## Installation
 
@@ -33,7 +33,7 @@ You can install the development version of mypkg like so:
 This is a basic example which shows you how to solve a common problem:
 
 ```{r example}
-library(mypkg)
+#library(mypkg)
 ## basic example code
 ```
 
@@ -52,3 +52,5 @@ plot(pressure)
 ```
 
 In that case, don't forget to commit and push the resulting figure files, so they display on GitHub and CRAN.
+
+END
